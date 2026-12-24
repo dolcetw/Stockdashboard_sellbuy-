@@ -1,7 +1,7 @@
 {
- "date": "20261223",
- "rows": 51714,
- "stocks": 1976,
- "file": "data/2026/broker_top15_20261223.csv.gz",
+ "date": "20261224",
+ "rows": 51480,
+ "stocks": 1977,
+ "file": "data/2026/broker_top15_20261224.csv.gz",
  "errors": {}
 }
